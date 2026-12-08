@@ -1,0 +1,30 @@
+{
+ "model": "ablation_t1280_i640x2",
+ "split": "eval_val",
+ "crops": 12,
+ "gt_trees": 332,
+ "gt_by_size": {
+  "small": 63,
+  "medium": 186,
+  "large": 83
+ },
+ "mAP50": 0.756923118896759,
+ "mAP50_95": 0.5984536124352243,
+ "AP_small": 0.5144187923600775,
+ "AP_medium": 0.6175340209280267,
+ "AP_large": 0.651032741008417,
+ "AR_small": 0.8253968253968254,
+ "latency_ms_4k": 567.617266002344,
+ "at_conf": {
+  "conf": 0.5,
+  "precision": 0.7781569965870307,
+  "recall": 0.6867469879518072,
+  "F1": 0.7296,
+  "TP": 228,
+  "FP": 65,
+  "FN": 104,
+  "count_MAE": 3.75,
+  "count_rel_err_total": 0.11746987951807229,
+  "count_bias": -3.25
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "test_trees": 325,
+ "test_small_frac": 0.12,
+ "test_median_px": 87.05015795505486,
+ "val_trees": 406,
+ "silver_train_boxes_tiles": 17781,
+ "review_video_items": 80,
+ "review_video_ok": 11492,
+ "review_dji_ok": 1026,
+ "review_dji_rej": 92,
+ "species_video_labeled": 1200
+}

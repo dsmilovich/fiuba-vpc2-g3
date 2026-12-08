@@ -1,0 +1,9 @@
+results/
+logs/
+data/dataset_clean_agn/
+runs/*_repro/
+runs/**/*_publicado.pt
+/*.pt
+__pycache__/
+.ipynb_checkpoints/
+.venv/

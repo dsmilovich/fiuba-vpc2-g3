@@ -1,0 +1,10 @@
+# Taxonomía acordada (18/11/2026): grupos morfológicos distinguibles desde dron oblicuo.
+names:
+  0: pino          # Pinus spp. (halepensis, elliottii, pinaster): copa irregular, mechones de acículas
+  1: cipres_cedro  # coníferas cónicas/columnares: Cupressus, Cedrus, Picea, Thuja arbórea
+  2: nativa        # monte nativo: espinillo (Vachellia caven), chañar, algarrobo (Neltuma), tala; copa en sombrilla
+  3: latifoliada   # latifoliadas exóticas/ornamentales: fresno, olmo, paraíso, acacias, sauce, álamo, palmeras
+  4: seco          # árbol muerto o sin follaje
+# Mapeo provisorio cluster DINOv2 (data/species_explore, k=16) -> clase, por inspección visual.
+# Se usa sólo para PRE-asignar la especie; la clase final la confirma un humano.
+cluster_to_class: {0: 3, 1: 3, 2: 3, 3: 3, 4: 3, 5: 0, 6: 1, 7: 3, 8: 3, 9: 2, 10: 3, 11: 3, 12: 1, 13: 0, 14: 2, 15: 1}

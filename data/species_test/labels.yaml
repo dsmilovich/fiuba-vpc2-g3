@@ -1,0 +1,8 @@
+# Especie del set de TEST, etiquetada a ciegas (sin ver predicciones). L=latifoliada P=pino C=cipres_cedro N=nativa S=seco I=indeterminado
+p00: "C C L C C C C I P L L L L I L L L L L L L L I I L L L L L L S L L L L L L L L L"
+p01: "L L N N L N I I L L L L L L I L L L L N L L N N L C P L L L L C C C I L L L C L"
+p02: "L C C L S L I I I L L L L L I C L I I I C L C C L I I I C P P P P P P L P C L L"
+p03: "L L I S L L L I C L L L C I C I I I L L I I L L I I I I I I C L L N C L I I L L"
+p04: "N I I C L C L I I I I I I N C P C L C I I S C L I I N C C L C C C C C C C C C C"
+p05: "C C L L L N N N N N N N N N I I I C C C I I I I L L I I C C I C L I L N L I L I"
+p06: "L L L L L I I L I L L I I L L L L"

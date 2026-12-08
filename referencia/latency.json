@@ -1,0 +1,26 @@
+{
+ "c_y26m": {
+  "ms_median": 1094.752740493277,
+  "tiles": "640",
+  "imgsz": "1280",
+  "gpu": "NVIDIA GB10"
+ },
+ "c_y26m_native": {
+  "ms_median": 212.45610200276133,
+  "tiles": "1280",
+  "imgsz": "1280",
+  "gpu": "NVIDIA GB10"
+ },
+ "c_y26s": {
+  "ms_median": 565.2597955049714,
+  "tiles": "640",
+  "imgsz": "1280",
+  "gpu": "NVIDIA GB10"
+ },
+ "c_rtdetr": {
+  "ms_median": 1455.7823405048111,
+  "tiles": "640",
+  "imgsz": "1280",
+  "gpu": "NVIDIA GB10"
+ }
+}

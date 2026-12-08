@@ -1,0 +1,58 @@
+{
+ "test__c_rtdetr": {
+  "FP": 352,
+  "dup": 25,
+  "group": 13,
+  "partial": 176,
+  "bg": 138
+ },
+ "test__c_y26m": {
+  "FP": 173,
+  "dup": 6,
+  "group": 7,
+  "partial": 89,
+  "bg": 71
+ },
+ "test__c_y26m_native": {
+  "FP": 163,
+  "dup": 4,
+  "group": 11,
+  "partial": 93,
+  "bg": 55
+ },
+ "test__gdino": {
+  "FP": 315,
+  "dup": 9,
+  "group": 5,
+  "partial": 171,
+  "bg": 130
+ },
+ "val__c_rtdetr": {
+  "FP": 141,
+  "dup": 16,
+  "group": 7,
+  "partial": 68,
+  "bg": 50
+ },
+ "val__c_y26m": {
+  "FP": 82,
+  "dup": 3,
+  "group": 3,
+  "partial": 40,
+  "bg": 36
+ },
+ "val__c_y26m_native": {
+  "FP": 70,
+  "dup": 3,
+  "group": 4,
+  "partial": 42,
+  "bg": 21
+ },
+ "val__gdino": {
+  "FP": 141,
+  "dup": 5,
+  "group": 1,
+  "partial": 91,
+  "bg": 44
+ }
+}

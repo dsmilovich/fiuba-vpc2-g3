@@ -1,0 +1,16 @@
+# torch con CUDA
+torch==2.14.1
+torchvision
+ultralytics==8.4.215
+transformers==5.23.0
+timm==1.0.31
+numpy
+pandas
+matplotlib
+opencv-python
+pillow
+pyyaml
+scikit-learn
+pycocotools
+lap
+jupyter

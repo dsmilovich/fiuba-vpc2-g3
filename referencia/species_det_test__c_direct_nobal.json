@@ -1,0 +1,21 @@
+{
+ "name": "c_direct_nobal",
+ "det": "runs/c_y26m_sp6_nobal/weights/best.pt",
+ "species": null,
+ "mAP50": 0.39887666508302766,
+ "mAP50_95": 0.3072449594400657,
+ "AP50_per_species": {
+  "pino": 0.2578575780903906,
+  "cipres_cedro": 0.274248930262561,
+  "nativa": 0.7281902345074966,
+  "latifoliada": 0.3528984637428088,
+  "seco": 0.38118811881188114
+ },
+ "gt_per_species": {
+  "pino": 10,
+  "cipres_cedro": 50,
+  "nativa": 19,
+  "latifoliada": 107,
+  "seco": 4
+ }
+}

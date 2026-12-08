@@ -1,0 +1,11 @@
+{
+ "Boxes": 9873,
+ "VideoBoxes": 8931,
+ "Removed": 2087,
+ "Clusters": 100,
+ "MixedClusters": 35,
+ "MixedBoxes": 3810,
+ "Manual": 700,
+ "ManualDropPct": "60",
+ "ProbeAcc": "0.75"
+}

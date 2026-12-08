@@ -1,0 +1,94 @@
+{
+ "tag": "vit_small_patch14_dinov2.lvd142m_nobal",
+ "acc": 0.6666666666666666,
+ "macro_f1": 0.7207110000623956,
+ "acc_identificables": 0.8214285714285714,
+ "per_class": {
+  "pino": {
+   "precision": 0.6666666666666666,
+   "recall": 0.8571428571428571,
+   "f1-score": 0.75,
+   "support": 42.0
+  },
+  "cipres_cedro": {
+   "precision": 0.68,
+   "recall": 0.7083333333333334,
+   "f1-score": 0.6938775510204082,
+   "support": 24.0
+  },
+  "nativa": {
+   "precision": 0.5,
+   "recall": 0.875,
+   "f1-score": 0.6363636363636364,
+   "support": 8.0
+  },
+  "latifoliada": {
+   "precision": 0.43661971830985913,
+   "recall": 0.8378378378378378,
+   "f1-score": 0.5740740740740741,
+   "support": 37.0
+  },
+  "seco": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1-score": 1.0,
+   "support": 1.0
+  },
+  "indeterminado": {
+   "precision": 0.9066666666666666,
+   "recall": 0.53125,
+   "f1-score": 0.6699507389162561,
+   "support": 128.0
+  }
+ },
+ "confusion": [
+  [
+   36,
+   1,
+   2,
+   3,
+   0,
+   0
+  ],
+  [
+   3,
+   17,
+   0,
+   2,
+   0,
+   2
+  ],
+  [
+   0,
+   0,
+   7,
+   1,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   1,
+   31,
+   0,
+   5
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   15,
+   7,
+   4,
+   34,
+   0,
+   68
+  ]
+ ]
+}

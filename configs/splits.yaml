@@ -1,0 +1,10 @@
+# División temporal del video DJI_20261115163955_0172_D.MP4 (88 s, 59.94 fps).
+# Los frames se extraen a 2 fps (frames_2fps/f_NNNN.jpg, t = (N-1)/2 s).
+# Se dejan 2 s de separación entre tramos para reducir la fuga por frames casi
+# idénticos. Limitación: el dron sobrevuela zonas parecidas
+# en distintos tramos, por eso además se evalúa en un video externo.
+fps: 2.0
+splits:
+  train: [[0, 50]]
+  val:   [[52, 64]]
+  test:  [[66, 88.2]]

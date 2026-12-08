@@ -1,0 +1,28 @@
+# Auditoría GT test. Agregar sólo árboles individuales discernibles no cubiertos por el GT
+# (no partes de árboles ya marcados, no arbustos/cercos/pilas de ramas).
+# sheet_00 add:
+A3 A5 A8 A24 A29 A34 A36 A39
+# sheet_01 add:
+A73 A75
+# sheet_02 add:
+A81 A83 A106
+# sheet_03 add:
+A144 A146 A149
+# sheet_04 add:
+A165 A183 A184 A186 A187
+# sheet_05 add:
+A212
+# sheet_06 add:
+A255 A257 A260 A261 A264
+# sheet_07 add:
+A298
+# sheet_08 add:
+A327 A328 A329 A330
+# sheet_09 add:
+A373 A374 A379 A390 A392 A394
+# sheet_10 add:
+A407
+# sheet_10 remove (GT que no es árbol individual: postes, arbustos, fragmentos):
+R5 R6 R15 R17 R19 R20 R22 R25 R27
+# sheet_11 remove:
+R29 R31 R33 R34 R35
